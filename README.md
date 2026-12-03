@@ -1,4 +1,4 @@
-### Zezi Zeng
+### Zezi Zeng · 曾泽梓
 
 Master's student @ Xi'an Jiaotong University · Research at MSRA's Visual Computing Group
 
