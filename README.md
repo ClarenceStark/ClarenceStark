@@ -1,6 +1,6 @@
 ### Zezi Zeng · 曾泽梓
 
-Master's student @ Xi'an Jiaotong University · Research at MSRA's Visual Computing Group
+Master's student @ Xi'an Jiaotong University · Research @ MSRA's Visual Computing Group
 
 [Homepage](https://clarencestark.github.io/) · [Email](mailto:clarencestark.g@gmail.com)
 
